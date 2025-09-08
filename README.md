@@ -9,5 +9,3 @@ It comes preconfigured with the following features:
 - ✅ **Docker support** (`docker-compose.yml` included)
 - ✅ **SQL Server libraries installed** (`Microsoft.EntityFrameworkCore.SqlServer`, etc.)
 - ❌ **Database connection string is NOT set** → users must provide their own
-
----
